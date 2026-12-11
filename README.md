@@ -1,2 +1,3 @@
-# atf-warmup-pilot-09
-Synthetic ACMP staging warmup pilot fixture
+# Checklist
+
+Synthetic test app for the ATF AI Challenge staging pilot. Open `index.html` or visit the GitHub Pages site.
